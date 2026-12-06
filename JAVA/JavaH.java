@@ -3,11 +3,11 @@ import java.util.Scanner;
 public class JavaH {
     public static void main(String[] args) {
         int n = 3;
-        Scanner sc = new Scanner(System.in);
-        int[][] arr = new int[n][n];
-        int[] rs = new int[n];
-        int[] cs = new int[n];
-        int pds = 0, sds = 0;
+        try (Scanner sc = new Scanner(System.in)) {
+            int[][] arr = new int[n][n];
+            int[] rs = new int[n];
+            int[] cs = new int[n];
+            int pds = 0, sds = 0;
 
     
         for (int i = 0; i < n; i++) {
@@ -50,7 +50,8 @@ public class JavaH {
             System.out.println("Column " + i + " sum = " + cs[i]);
         }
 
-        System.out.println("\nPrimary Diagonal Sum : " + pds);
-        System.out.println("Secondary Diagonal Sum : " + sds);
+            System.out.println("\\nPrimary Diagonal Sum : " + pds);
+            System.out.println("Secondary Diagonal Sum : " + sds);
+        }
     }
 }

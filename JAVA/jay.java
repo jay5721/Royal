@@ -1,7 +1,7 @@
 import java.util.*;
 import static java.lang.System.*;
 
-public class TestApp3 {
+public class jay {
     public static void main(String args[]) {
         Scanner sc = new Scanner(in);
 
@@ -37,4 +37,15 @@ public class TestApp3 {
             case 4:
                 if (no2 != 0) {
                     ans = no1 / no2;
-                    out.println("Division
+                    out.println("Division : " + ans);
+                } else {
+                    out.println("Cannot divide by zero.");
+                }
+                break;
+            default:
+                out.println("Invalid choice.");
+        }
+
+        sc.close();
+    }
+}

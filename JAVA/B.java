@@ -1,8 +1,8 @@
 class B{
-	public static void main(string args)
+	public static void main(String[] args)
 	{
-	systm.out.println("hello world");
-	systm.out.println("JAY");	
+	System.out.println("hello world");
+	System.out.println("JAY");	
 
 }
 

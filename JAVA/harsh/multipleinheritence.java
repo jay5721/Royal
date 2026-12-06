@@ -39,7 +39,7 @@ class C implements A, B {
 }
 
 
-public class multipleInheritance {
+class multipleInheritance {
     public static void main(String[] args) {
         C c = new C();           
         c.displayData();         

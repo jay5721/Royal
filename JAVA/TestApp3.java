@@ -1,7 +1,13 @@
-package classobj;
 import java.util.Scanner;
 
 public class TestApp3 {
+    static class Student {
+        int rno;
+        String name;
+        int std;
+        int marks;
+    }
+
     public static void main(String args[]) {
         // int a[] = new int[5];
         // System.out.println("int Array Object : " + a);
@@ -9,9 +15,8 @@ public class TestApp3 {
         Student s[] = new Student[3];
         System.out.println("Student Array Object : " + s);
 
-        Scanner sc = new Scanner(System.in);
-
-        for (int i = 0; i < 3; i++) {
+        try (Scanner sc = new Scanner(System.in)) {
+            for (int i = 0; i < 3; i++) {
             s[i] = new Student();
             System.out.println("Student S[" + i + "] : " + s[i]);
 
@@ -27,10 +32,11 @@ public class TestApp3 {
 
             System.out.println("Enter Marks : ");
             s[i].marks = sc.nextInt();
-        }
+            }
 
-        for (int i = 0; i < 3; i++) {
-            System.out.println(s[i].rno + " " + s[i].name + " " + s[i].std + " " + s[i].marks);
+            for (int i = 0; i < 3; i++) {
+                System.out.println(s[i].rno + " " + s[i].name + " " + s[i].std + " " + s[i].marks);
+            }
         }
     }
 }

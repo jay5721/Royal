@@ -1,4 +1,3 @@
-package harsh.Method;
 class StringEx {
     public static void main(String[] args) {
         String name1 = "Harsh";

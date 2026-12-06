@@ -61,5 +61,6 @@ public class array1 {
             System.out.println();
         }
 
+        sc.close();
     }
 }

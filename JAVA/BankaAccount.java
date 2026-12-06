@@ -3,9 +3,8 @@ import java.util.Scanner;
 class BankAccount
 {
 	int accountBalance = 25000;
-	Scanner sc = new Scanner(System.in);
 	
-	void deposit()
+	void deposit(Scanner sc)
 	{
 		System.out.print("Enter Amount to be deposited : ");
 		int amount = sc.nextInt();
@@ -14,7 +13,7 @@ class BankAccount
 		System.out.println(amount  + " deposited Successfully..\n");
 	}
 	
-	void withdraw()
+	void withdraw(Scanner sc)
 	{
 		System.out.print("Enter Amount to be withdrawn : ");
 		int amount = sc.nextInt();
@@ -38,7 +37,7 @@ class BankAccount
 
 class SavingsAccount extends BankAccount
 {
-	void minimumBalance()
+	void minimumBalance(Scanner sc)
 	{
 		if(accountBalance <= 100)
 		{
@@ -46,35 +45,36 @@ class SavingsAccount extends BankAccount
 		}
 		else
 		{
-			withdraw();
+			withdraw(sc);
 		}
 	}
 }
 
-public class JavaH
+public class BankaAccount
 {
 	public static void main(String [] args)
 	{
 		int choice = 0;
 		SavingsAccount sa = new SavingsAccount();
-		Scanner sc = new Scanner(System.in);
-		
-		while(choice != 4)
+		try (Scanner sc = new Scanner(System.in))
 		{
-			System.out.println("1. Deposit\n2. Withdraw\n3. Check Balance\n4. Exit");
-			System.out.print("Enter Your Choice : ");
-			choice = sc.nextInt();
-			switch(choice)
+			while(choice != 4)
 			{
-				case 1 : sa.deposit();
-						 break;
-				case 2 : sa.minimumBalance();
-						 break;
-				case 3 : sa.displayCurrentBalance();
-						 break;
-				case 4 : System.out.println("Exiting From Bank.....Thanks for Visit...");
-						 break;
-				default : System.out.println("Try Again..\n");
+				System.out.println("1. Deposit\n2. Withdraw\n3. Check Balance\n4. Exit");
+				System.out.print("Enter Your Choice : ");
+				choice = sc.nextInt();
+				switch(choice)
+				{
+					case 1 : sa.deposit(sc);
+							 break;
+					case 2 : sa.minimumBalance(sc);
+							 break;
+					case 3 : sa.displayCurrentBalance();
+							 break;
+					case 4 : System.out.println("Exiting From Bank.....Thanks for Visit...");
+							 break;
+					default : System.out.println("Try Again..\n");
+				}
 			}
 		}
 	}

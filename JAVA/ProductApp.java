@@ -10,9 +10,8 @@ class Product {
 
 public class ProductApp {
     public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-
-        Product p = new Product();
+        try (Scanner sc = new Scanner(System.in)) {
+            Product p = new Product();
 
         System.out.print("Enter Product ID: ");
         p.id = sc.nextInt();
@@ -36,6 +35,7 @@ public class ProductApp {
         System.out.println("Name: " + p.name);
         System.out.println("Price: " + p.price);
         System.out.println("Quantity: " + p.quantity);
-        System.out.println("Category: " + p.category);
+            System.out.println("Category: " + p.category);
+        }
     }
 }

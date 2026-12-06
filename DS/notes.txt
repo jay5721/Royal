@@ -1,0 +1,247 @@
+
+
+1) time complexity  -- number of instructions 
+2) space complexity -- memory 
+
+
+
+
+ALGO
+DATA 
+
+                                DS 
+        Linear DS                               NoN Linear DS 
+        array                                   Tree 
+        stack                                   Graph 
+        queue 
+        linked list 
+
+searching 
+    1) linear search 
+    2) binary search 
+
+sorting 
+    1) bubble 
+    2) selection
+    3) insertion 
+    4) merge 
+    5) quick 
+    
+-------------------------------------------------------------------------------------------------
+
+What is data structure?
+A Data Structure is a way of organizing, storing and managing data in a computer 
+                so that we can access and modify it efficiently.
+
+
+
+
+What is a Data Structure?
+Programming language
+Way to organize and store data
+Operating system
+Compiler
+
+
+code ? language ? 
+    C C++ Java Python 
+    ?
+    C --- Java --leet code 
+
+
+
+Which is a Linear Data Structure?
+Tree
+Graph
+Array
+Network
+
+
+What is an Algorithm?
+Collection of hardware
+Step-by-step problem-solving procedure
+Database
+Variable
+
+
+Which operation finds an element?
+Sorting
+Searching
+Insertion
+Deletion
+
+
+What is the first index of a C/Java array?
+1
+-1
+0
+2
+
+
+--------------------------------------------------------------------------------------------------
+
+1) time complexity 
+2) space complexity 
+
+
+Time complexity ---> 
+
+Hmt -> Ahd :   2HR[train] , 2HR[train] , 1.5HR[car][nano] , 1.5HR[car][ferrari]  [ 90KM ]
+
+50lines => 2second[256mb ram] , 5second[1cpu,256 mb ram] , 0.5second[8GB RAM i9] , 3second[P4] , 3second[P2] , 1second[super computer]
+loops 
+
+
+instructions 
+
+space complexity ===>  space -- memory 
+eclipse --> 
+vscode --> 
+
+
+calculate?
+--------------------------------------------------------------------------------------------------
+int a = 10;
+int b = 20;
+int sum = a + b;
+System.out.println(sum);
+
+4
+constant 
+O(1)
+
+
+int a = 10;
+int b = 20;
+int c = 30
+int sum = a + b  + c;
+System.out.println(sum);
+5
+constant 
+O(1) 
+
+
+for(i=1;i<=10;i++){
+    S.o.p(i); 
+}
+10
+constant
+O(1)
+
+int n=10;
+for(i=1;i<=n;i++){
+    S.o.p(i); 
+}
+constant?
+O(n)
+
+ 
+notation 
+    BIG O 
+
+
+BIS-->  
+O(1)
+O(n)
+
+60 min 
+
+notation => 
+BIG O => Worst Case ==> 
+Omega => Best Case => 
+Theta => Avg Case => 
+
+
+----------------------------------------------------------------
+
+array --> 
+            a = 10 
+            a = 20 
+            array => collection of items -> collection of same type of data type ->
+                                    with continues memory allocation 
+
+            single Variable => multiple values hold 
+
+            int a; 
+            a = 10; 
+
+            int arr[5]; // 5 values 
+
+            10 20 30 40 50 
+            array element can access using index
+            index starts with 0 ends with SIZE-1 
+
+            arr[0] 
+            arr[1]
+            arr[2] 
+            arr[3] 
+            arr[4] 
+            
+            arr[0] = 10  
+            arr[1] = 20 
+            arr[2] = 30
+            arr[3] = 40
+            arr[4] = 50 
+
+
+            int -> 2 TC , 4 GCC 
+             
+            
+            int arr[5]; // bytes? 20 byte  
+
+            what is base address? 
+            2000 [ starting address ]
+
+            arr[3] => base address + (index * size)
+                   => 2000 + (3 * 4)
+                   => 2012 
+
+
+
+        int arr[5000];
+        base address = 2000
+        750th element ? 
+        base address + (index * size )
+        2000 + ( 749 * 4 ) 
+        4996
+
+
+
+-----------------------------------------------------------------------------------------------------
+declare an array of 5 
+scan 
+print 
+
+inputData() -> scan 
+printData() -> print 
+
+-----------------------------------------------------------------------------------------------------
+
+
+STACK 
+
+Lifo -> last in first out 
+
+whatsapp message 
+gmail  mail 
+photo 
+call log -- history 
+
+plate 
+
+
+stack 
+a + b 
+a + b * c 
+
+
+insert  --- PUSH 
+remove  --- POP 
+display --- display 
+            peep 
+            peak 
+
+
+PUSH 
+
+display 
