@@ -5,7 +5,7 @@ public class TestApp3 {
         // int a[] = new int[5];
         // System.out.println("int Array Object : " + a);
 
-        Student s[] = new Student[3];
+        Student s[] = new Student[3];            
         System.out.println("Student Array Object : " + s);
 
         Scanner sc = new Scanner(System.in);
@@ -30,6 +30,14 @@ public class TestApp3 {
 
         for (int i = 0; i < 3; i++) {
             System.out.println(s[i].rno + " " + s[i].name + " " + s[i].std + " " + s[i].marks);
+               }
         }
     }
+}
+
+class Student {
+    int rno;
+    String name;
+    int std;
+    int marks;
 }
