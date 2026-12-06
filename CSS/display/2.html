@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cursor Demo</title>
+    <style>
+       
+        div {
+            width: 100px;
+            height: 100px;
+            display: inline-block;
+          
+        }
+        .red {
+            background-color: red;
+        }
+        .red:hover {
+            cursor: help;
+        }
+        .wait {
+            background-color: aqua;
+            color: black;
+        }
+        .wait:hover {
+            cursor: wait;
+        }
+        .cursor {
+            background-color: green;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="red">Help</div>
+    <div class="wait">Wait</div>
+    <div class="cursor">Default</div>
+</body>
+</html>

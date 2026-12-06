@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Cards</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f4f4f4;
+        }
+
+        .box {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-evenly;
+            flex-wrap: wrap;
+                   gap: 20px;
+        }
+
+        .card {
+            flex: 1 1 120px; /* responsive scaling */
+            max-width: 200px;
+            height: 120px;
+            background-color: bisque;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 16px;
+            transition: all 0.3s ease;
+            box-shadow: 2px 2px 6px rgba(0,0,0,0.1);
+        }
+
+        .card:hover {
+            background-color: lightcoral;
+            box-shadow: 4px 4px 12px rgba(0,0,0,0.3);
+            cursor: pointer;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <div class="card">Total Users</div>
+        <div class="card">Total Orders</div>
+        <div class="card">Total Returns</div>
+        <div class="card">Total Products</div>
+    </div>
+</body>
+</html>

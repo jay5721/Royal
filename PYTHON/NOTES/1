@@ -1,0 +1,88 @@
+🐍 Python Programming: Essential Study Notes
+
+1. Introduction to Python
+
+  - High-Level Language: Python hides complex hardware details. You focus on
+    logic, not how the computer stores memory.
+      - Example: print(20 + 30) outputs 50 without needing to manage CPU
+        registers.
+  - Object-Oriented Programming (OOP): A way to organize code using Classes and
+    Objects.
+      - Class: A blueprint or template (e.g., a "Student" form).
+      - Object: A real instance of that blueprint (e.g., a specific student
+        named "Roshan").
+
+2. Key Features of Python
+
+1.  Dynamically Typed: No need to declare data types (int, string). Python
+    detects them automatically.
+2.  Large Standard Library: Thousands of built-in modules (like math) to do
+    complex tasks easily.
+3.  Platform Independent: Write code once; run it on Windows, macOS, or Linux.
+4.  Free and Open Source: Free to download; anyone can see or modify the source
+    code.
+5.  Portable: Programs can be moved from one computer to another easily.
+6.  Extensible: You can plug in code from other languages like C or C++.
+
+3. Basic Syntax & Indentation
+
+  - Case Sensitivity: Name and name are treated as two different things.
+  - Indentation (Mandatory): Python uses spaces (usually 4) instead of curly
+    braces { } to define blocks of code.
+      - The Colon (:): An indented block always starts after a line ending with
+        a colon.
+      - Error: Missing indentation leads to an IndentationError.
+
+Example of Correct Indentation:
+
+if 5 > 2:
+    print("Correct Indent") # This is inside the IF block
+
+4. Naming Identifiers
+
+Identifiers are names given to variables, functions, or classes.
+
+  - Rule 1: Must start with a letter (a-z) or an underscore (_).
+  - Rule 2: Cannot start with a number (e.g., 1name is Invalid).
+  - Rule 3: No special characters allowed (like @, $, %).
+  - Rule 4: Cannot use Reserved Keywords (like if, else, def).
+
+Meaningful Names: Always use names that describe the data.
+
+  - Poor: x = "Roshan"
+  - Good: student_name = "Roshan"
+
+5. Variables and Literals
+
+Variables
+
+A variable is a name given to a memory location to store data.
+
+  - Dynamic Storage: The value can change during the program.
+  - Syntax: variable_name = value
+
+Literals
+
+A literal is a fixed constant value written directly in the code.
+
+| Literal Type       | Description            | Example           |
+| :----------------- | :--------------------- | :---------------- |
+| **String Literal** | Text inside quotes     | `"Roshan"`        |
+| **Integer**        | Whole numbers          | `25`, `-5`        |
+| **Float**          | Decimal numbers        | `3.14`, `2.0`     |
+| **Complex**        | Real + Imaginary parts | `1 + 2j`          |
+| **Boolean**        | Logical values         | `True` or `False` |
+
+🧠 Quick Revision (Exam Q&A)
+
+Q. What is a class? A. A blueprint or template used to create objects.
+
+Q. Why is Python "Dynamically Typed"? A. Because we don't have to define the
+data type; Python identifies it automatically.
+
+Q. What is the standard practice for indentation? A. Using 4 spaces per level.
+
+Q. Can a variable name start with a number? A. No, it must start with a letter
+or an underscore.
+
+Class = Blueprint 🏗️ Object = Real thing 🎯 Indentation = Code Structure 📑 +

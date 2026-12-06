@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Chessboard</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #2f3542;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+        }
+
+        .chess-container {
+            text-align: center;
+            color: white;
+        }
+
+        #chessboard {
+            display: grid;
+            grid-template-columns: repeat(8, 70px);
+            grid-template-rows: repeat(8, 70px);
+            border: 5px solid #1e222b;
+            box-shadow: 0 12px 35px rgba(0,0,0,0.6);
+            border-radius: 4px;
+        }
+
+        .square {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 45px;
+            cursor: pointer;
+            -webkit-user-select: none;
+            user-select: none;
+            transition: background-color 0.15s ease;
+        }
+
+        /* Board Colors */
+        .light {
+            background-color: #f0d9b5;
+        }
+
+        .dark {
+            background-color: #b58863;
+        }
+
+        /* Highlight Selected Piece */
+        .selected {
+            background-color: #7a9a60 !important;
+        }
+
+        /* Subtle hover effect on squares */
+        .square:hover {
+            opacity: 0.9;
+        }
+
+        #status {
+            margin-top: 20px;
+            font-size: 1.3rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            background: #1e222b;
+            padding: 8px 20px;
+            border-radius: 20px;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="chess-container">
+        <h2>Chessboard</h2>
+        <div id="chessboard"></div>
+        <div id="status">Turn: White</div>
+    </div>
+
+    <script>
+        const board = document.getElementById('chessboard');
+        const statusText = document.getElementById('status');
+
+        // Unicode dictionary mapping for chess pieces
+        const pieces = {
+            'r': '♜', 'n': '♞', 'b': '♝', 'q': '♛', 'k': '♚', 'p': '♟', // Black (lowercase)
+            'R': '♖', 'N': '♘', 'B': '♗', 'Q': '♕', 'K': '♔', 'P': '♙', // White (uppercase)
+            ' ': '' // Empty Square
+        };
+
+        // 8x8 Matrix representing the initial board state
+        const startingBoard = [
+            ['r', 'n', 'b', 'q', 'k', 'b', 'n', 'r'],
+            ['p', 'p', 'p', 'p', 'p', 'p', 'p', 'p'],
+            [' ', ' ', ' ', ' ', ' ', ' ', ' ', ' '],
+            [' ', ' ', ' ', ' ', ' ', ' ', ' ', ' '],
+            [' ', ' ', ' ', ' ', ' ', ' ', ' ', ' '],
+            [' ', ' ', ' ', ' ', ' ', ' ', ' ', ' '],
+            ['P', 'P', 'P', 'P', 'P', 'P', 'P', 'P'],
+            ['R', 'N', 'B', 'Q', 'K', 'B', 'N', 'R']
+        ];
+
+        let selectedSquare = null;
+        let currentTurn = 'White';
+
+        // Render board layout dynamically
+        function createBoard() {
+            board.innerHTML = ''; // Clear previous board state
+            
+            for (let row = 0; row < 8; row++) {
+                for (let col = 0; col < 8; col++) {
+                    const square = document.createElement('div');
+                    
+                    // Alternating light and dark pattern
+                    const isLight = (row + col) % 2 === 0;
+                    square.classList.add('square', isLight ? 'light' : 'dark');
+                    
+                    square.dataset.row = row;
+                    square.dataset.col = col;
+
+                    const pieceCode = startingBoard[row][col];
+                    square.textContent = pieces[pieceCode];
+                    
+                    if (pieceCode !== ' ') {
+                        square.dataset.color = pieceCode === pieceCode.toUpperCase() ? 'White' : 'Black';
+                    }
+
+                    square.addEventListener('click', handleSquareClick);
+                    board.appendChild(square);
+                }
+            }
+        }
+
+      
+        function handleSquareClick(event) {
+            const square = event.currentTarget;
+            const row = parseInt(square.dataset.row);
+            const col = parseInt(square.dataset.col);
+            const pieceColor = square.dataset.color;
+
+            if (pieceColor === currentTurn) {
+                if (selectedSquare) {
+                    selectedSquare.classList.remove('selected');
+                }
+                selectedSquare = square;
+                square.classList.add('selected');
+                return;
+            }
+
+            if (selectedSquare) {
+                const fromRow = parseInt(selectedSquare.dataset.row);
+                const fromCol = parseInt(selectedSquare.dataset.col);
+                const movingPiece = startingBoard[fromRow][fromCol];
+
+                startingBoard[row][col] = movingPiece;
+                startingBoard[fromRow][fromCol] = ' ';
+
+                selectedSquare.classList.remove('selected');
+                selectedSquare = null;
+                currentTurn = currentTurn === 'White' ? 'Black' : 'White';
+                statusText.textContent = `Turn: ${currentTurn}`;
+
+                createBoard();
+            }
+        }
+
+              createBoard();
+    </script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<html>
+<head>
+    <title>Form</title>
+</head>
+<body>
+    <center>
+    <h1>Form</h1>
+    <form action="#" method="post">
+        <label>First Name*: <input type="text" name="firstName" required></label><br><br>
+        <label>Last Name*: <input type="text" name="lastName" required></label><br><br>
+        <label>Email*: <input type="email" name="email" required></label><br><br>
+        <label>Mobile*: <input type="tel" name="mobile" pattern="\d{10}" required></label><br><br>
+
+        <label>Gender*:</label>
+        <input type="radio" name="gender" value="Male" required> Male
+        <input type="radio" name="gender" value="Female" required> Female<br><br>
+
+        <label>Date of Birth*:</label>
+        <input type="text" name="dob" placeholder="dd-mm-yyyy"><br><br>
+        <label>Address:</label>
+         <textarea name="address" rows="3" cols="30"></textarea><br><br>
+        <label>City*:</label>
+         <input type="text" name="city" ><br><br>
+        <label>Area Pin*:</label>
+         <input type="text" name="pin"><br><br>
+        <label>State:</label>
+         <input type="text" name="state"><br><br>
+
+        <label>Qualification:
+            <select name="qualification">
+                <option value="">Select Qualification</option>
+                <option value="High School">High School</option>
+                <option value="Diploma">Diploma</option>
+                <option value="Bachelor">Bachelor's</option>
+                <option value="Master">Master's</option>
+                <option value="PhD">PhD</option>
+            </select>
+        </label><br><br>
+
+        <label>Specialization:</label><br>
+        <input type="checkbox" name="specialization" value="Computer Science"> Computer Science<br>
+        <input type="checkbox" name="specialization" value="Information Technology"> Information Technology<br>
+        <input type="checkbox" name="specialization" value="Computer Architecture"> Computer Architecture<br>
+        <input type="checkbox" name="specialization" value="Telecommunication"> Tele communication<br><br>
+
+        <label>Password: <input type="password" name="password"></label><br><br>
+        <label>File: <input type="file" name="file" multiple></label><br><br>
+
+        <input type="submit" value="Register">
+    </form>
+    </center>
+</body>
+</html>

@@ -1,0 +1,35 @@
+num = prompt("enter No = ")
+var no = num
+var d = ""
+var even = ""
+var odd = ""
+var e_count = 0
+var o_count = 0
+
+function odd_even()
+{
+    while(no > 0)
+    {
+        d = no % 10
+
+        if(d % 2 == 0)
+        {
+            even = d + even //123 --> 2
+            e_count++ //1
+        }
+        else
+        {
+            odd = d + odd //31 --> 4
+            o_count++ //2
+        }
+
+        no = Math.floor(no / 10)
+    }
+
+    console.log("Even numbers = " + even)
+    console.log("Even Numbers Count = " + e_count)
+    console.log("Odd numbers = " + odd)
+    console.log("Odd Numbers Count = " + o_count)
+}
+
+odd_even()

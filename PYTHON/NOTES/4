@@ -1,0 +1,46 @@
+### Python Functions
+
+#### 1. Introduction to Functions
+
+* **Concept:** A **function** is a reusable **block of code** that performs a **specific task**.
+
+
+* **Purpose:** Instead of writing the same code repeatedly, you can write it once inside a function and call it whenever needed.
+
+
+* **Benefits:** Functions make programs:
+* **Shorter**
+
+* **Organized**
+
+* **Reusable**
+
+* **Easier to maintain**
+
+#### Definition
+
+A function is a reusable block of code designed to perform a single, specific task. It can...
+
+---
+or
+### Definition
+
+A function is a reusable block of code designed to perform a single, specific task. It can accept input (parameters), process the data, and optionally return an output (return value).
+
+---
+
+### Key Features of Functions
+
+1. Functions are **reusable blocks of code**.
+
+2. Defined using the **`def`** keyword.
+
+3. Can accept **arguments (inputs)**.
+
+4. Can return **values (outputs)** using the `return` statement.
+
+5. Improve code readability and reduce duplication.
+
+6. Make programs modular and easier to debug.
+
+                                                                                                                                      

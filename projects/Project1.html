@@ -1,0 +1,513 @@
+<html>
+
+<head>
+    <title></title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<style>
+    .fa-cog {
+        /* animation: name duration timing-function delay; */
+        animation: spin 2s linear infinite;
+        padding: 5px;
+    }
+
+    @keyframes spin {
+        from {
+            transform: rotate(0deg);
+        }
+
+        to {
+            transform: rotate(360deg);
+        }
+
+    }
+
+    .fa-search {
+        border: 1px solid black;
+        width: 50px;
+        height: 20px;
+        border-radius: 5px;
+        text-align: center;
+        background-color: rgb(213, 209, 209);
+    }
+
+    body {
+        background-color: #e0e0e0;
+        font-family: sans-serif;
+        margin: 0;
+        padding: 10px;
+    }
+
+    .title-bar {
+        background-color: #333;
+        color: white;
+        padding: 10px;
+        font-size: 14px;
+        font-weight: bold;
+        border-bottom: 2px solid #fff;
+    }
+
+    /* 2. Category Container (4 Boxes Side-by-Side) */
+    .category-container {
+        display: flex;
+        /* Boxes ko ek line me lane ke liye */
+        gap: 2px;
+        /* Boxes ke beech ki white line */
+        background-color: #fff;
+        /* Border color */
+    }
+
+    .box {
+        flex: 1;
+        /* Chaaro boxes barabar jagah lenge */
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    /* Box ka uupar wala dark part */
+    .box-top {
+        background-color: #333;
+        color: white;
+        padding: 25px 0;
+        font-size: 35px;
+    }
+
+    /* Box ka niche wala red part */
+    .box-bottom {
+        background-color: #ff0000;
+        color: white;
+        padding: 8px 2px;
+        font-size: 11px;
+        text-transform: uppercase;
+        border-top: 1px solid #444;
+    }
+
+    /* 3. Recent Albums / Top Songs Section */
+    .section-header {
+        background-color: #444;
+        color: white;
+        padding: 8px;
+        margin-top: 10px;
+        font-size: 13px;
+    }
+
+    .items-row {
+        display: flex;
+        background-color: #fff;
+        gap: 2px;
+        padding: 2px 0;
+    }
+
+    .item {
+        flex: 1;
+        background-color: #555;
+        color: white;
+        padding: 8px 2px;
+        font-size: 10px;
+        text-align: center;
+        white-space: nowrap;
+    }
+
+    .header-bar {
+        background-color: #000;
+        color: #fff;
+        padding: 10px;
+        font-weight: bold;
+        font-size: 14px;
+        display: flex;
+        align-items: center;
+        margin-bottom: 5px;
+    }
+
+    /* Song List (Black boxes side by side) */
+    .songs-container {
+        display: flex;
+        gap: 2px;
+        /* Boxes ke beech ki patli line */
+        margin-bottom: 5px;
+    }
+
+    .song-box {
+        background-color: #000;
+        color: #fff;
+        flex: 1;
+        /* Sabko barabar jagah dene ke liye */
+        text-align: center;
+        padding: 8px 2px;
+        font-size: 11px;
+        white-space: nowrap;
+    }
+
+    /* Category Bar (Black box with Red View All) */
+    .category-container {
+        display: flex;
+        gap: 2px;
+        margin-bottom: 5px;
+    }
+
+    .cat-name {
+        background-color: #000;
+        color: #fff;
+        flex: 3;
+        /* Jyada jagah category name ko */
+        text-align: center;
+        padding: 8px;
+        font-size: 12px;
+    }
+
+    .view-all {
+        background-color: #ff0000;
+        /* Red color */
+        color: #fff;
+        flex: 1;
+        /* Kam jagah View All ko */
+        text-align: center;
+        padding: 8px;
+        font-size: 11px;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    .title-bar {
+        background: #000;
+        color: #fff;
+        padding: 10px;
+        font-weight: bold;
+        margin-bottom: 5px;
+        font-size: 14px;
+    }
+
+    /* 2. Small Buttons Row */
+    .button-row {
+        display: flex;
+        gap: 2px;
+        margin-bottom: 5px;
+    }
+
+    .btn-black {
+        background: #000;
+        color: #fff;
+        flex: 1;
+        text-align: center;
+        padding: 8px 2px;
+        font-size: 11px;
+    }
+
+    .btn-red {
+        background: #ff0000;
+        color: #fff;
+        padding: 8px 10px;
+        font-size: 11px;
+        text-decoration: none;
+    }
+
+    /* 3. Album Grid (3 Columns) */
+    .album-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        /* 3 barabar column */
+        gap: 5px;
+    }
+
+    .album-card {
+        background: #bbb;
+        /* Grey background */
+        display: flex;
+        align-items: center;
+    }
+
+    .album-card img {
+        width: 60px;
+        height: 60px;
+        object-fit: cover;
+    }
+
+    .album-info {
+        padding: 5px;
+        font-size: 11px;
+        line-height: 1.2;
+    }
+</style>
+
+<body>
+    <CENter>
+        <div style="background-color: burlywood; margin :0;padding: 10px; width: 1165px; align-items: center;">
+            <h3 style="color: yellow;">Crazy</h3>
+            <h3 style="margin-top:-39px;margin-left: 99px; color: crimson; ">Songs</h3>
+        </div>
+    </CENter>
+    <center>
+        <table border="2px" style="border: none; padding: 5px; height: 200px; width: 1200px;">
+            <tr style="background-color: black;color:white ;">
+
+                <th>bollywood Song</th>
+                <th>latest Song</th>
+                <th>indipop Songs</th>
+                <th>top 10 Songs </th>
+            </tr>
+            <tr style="background-color: black;color:white ;">
+                <th>bhojpuri Songs</th>
+                <th>malayalam Songs</th>
+                <th>tamil Songs</th>
+                <th>telugu Songs</th>
+            </tr>
+            <tr>
+
+                <th colspan="4" ; style="background-color: red; color: white; text-align: center; padding: 10px;"><i
+                        class="fas fa-cog" spin></i>A TO Z Bollywood MP3 Songs<i class="fas fa-cog" spin></i></th>
+            </tr>
+            <tr>
+                <th colspan="4" style="background-color:black;color:white;">letest bollywood punjabi indipop pagalworld
+                    MP3 Songs - PAGALWORLD</th>
+            </tr>
+    </center>
+    </table>
+
+    <input type="text" id="search" placeholder="search" style="width: 1130px;">
+    <i class="fas fa-search"></i>
+    <div style="width: 1200px;">
+        <h2 align="left">Welcome to CrazyZone</h2>
+        <p align="left">Pagalworld - New Hindi Songs Music is the best source of entertainment that keeps you entertain
+            all time.
+            Pagalworld.com contain free unlimited Entertainment Mp3 Songs for those who love to listen to Hindi mp3
+            song. Mp3
+            Pagal world is a pure, and fast website let you access free Hindi music. Get the latest and greatest hits
+            from a
+            collection of Bollywood Latest, Classics, Hindi, Ghazals, Indipop & Punjabi music! It is very pure and
+            straightforward Pagalworld website for listening to music. Pagalworld is a platform to get best mp3 songs
+            collection</p>
+
+        <h2 align="left">What is Pagalworld:</h2>
+        <p align="left">Pagal world We help you to find trending mp3 song, trending videos, and ringtones, we will help
+            you to get latest
+            Punjabi, Bollywood, latest songs video and ringtones collection, If you are want to download the ringtone of
+            Bollywood Ringtone, Top Ringtones for your mobile. Pagalworld is the best website for download ringtones in
+            free.
+            Pagalworld is an online music website which contains the online ringtones, mp3 songs in free. Visit
+            Pagalworld and
+            Download your favourite mp3 ringtones.
+
+            With the development of music sites, the tendency of listening to audio while running daily activities has
+            grown
+            significantly one of the millennials. While underlining the popularity of sound, this article mainly talks
+            about the
+            debut of internet music downloading portal sites. It points of the benefits of these portals. This report
+            tries to
+            provide readers with a summary of the significance and sources of electronic audio. It then proceeds to
+            discuss the
+            many benefits of the electronic format in regards to music. Also, it highlights how one may stream or
+            download one's
+            favourite pop tunes from reputed audio portals.</p>
+
+        <h2 align="left"> Why Pagalworld:</h2>
+        <p align="left">Wish to download free mp3 music? Have a look at pagalworld and find the hottest Bollywood mp3
+            music collection.
+            Pagalworld delivers the popup, remixed, DJ, celebration and latest mp3 music set at free of charge. Hurry to
+            get
+            your favourite tunes list from Pagalworld. Songs provide us with peace of mind, tranquillity, calmness and
+            emotional
+            upliftment. They could serve numerous diverse functions. For example, tunes can be performed for babies to
+            put them.
+            Music is utilised for entertainment through films and tv shows, although it's a source of inspiration and
+            upliftment
+            through parades, marches, etc.. Music could be of different types -- by the soothing music of old Hindi
+            movie tunes
+            to the peppy thing songs of the contemporary world. Among the factors for that music is most commonly
+            utilised in
+            modern times is through workout or exercise sessions. Music offers motivation.</p>
+
+        <h1 align="left"> Share Us:</h1>
+        <p align="left"> When you get our Pagalworld website don't forget to share with your friends.</h1>
+    </div>
+
+    <div style="background-color: black; margin :100PX; width: 1200px; height: 20px; margin-top: -40px;">
+        <h3 style="color: white; margin-left: -1000px;"><i class="fa-solid fa-arrow-right"></i>LATEST UPDATES</h3>
+
+    </div>
+    <table>
+        <tr>
+            <td>
+                <div style="background-color: white;height: 100px;width: 370px;">
+                    <img height="100px" src="./36ba29125571941.611c00bf76e9d.jpg" alt="img">
+                    <h4 style="margin-top: -100px;margin-left: 80px;">PUSPA
+                        <p
+                            style="border: 1px solid black;margin-left: 210px;margin-top: -18px; border-radius:3px;background-color: white;">
+                        </p>
+                    </h4>
+                    <h5 style="color: grey;margin-top: 0px;margin-left: 80px;">ALLU ARJUN</h5>
+                </div>
+            </td>
+            <td>
+                <div style="background-color: white;height: 100px;width: 370px;">
+                    <img height="100PX" src="./shreyas-raut-avatar-2.jpg" alt="img">
+                    <h4 style="margin-top: -100px;margin-left: 80px;">AVATAR-2
+                        <p
+                            style="border: 1px solid black;margin-left: 210px;margin-top: -18px; border-radius:3px;background-color: white;">
+                        </p>
+                    </h4>
+                    <h5 style="color: grey;margin-top: 0px;margin-left: 80px;">JACK SULLY</h5>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <div style="background-color: white;height: 100px;width: 370px;">
+                    <img height="100PX" src="./The-Bhootnii-09-306x393.jpeg" alt="img">
+                    <h4 style="margin-top: -100px;margin-left: 80px;">Bhootnii
+                        <p
+                            style="border: 1px solid black;margin-left: 210px;margin-top: -18px; border-radius:3px;background-color: white;">
+                        </p>
+                    </h4>
+                    <h5 style="color: grey;margin-top: 0px;margin-left: 80px;">Sanjay Dutt</h5>
+                </div>
+            </td>
+            <td>
+                <div style="background-color: white;height: 100px;width: 370px;">
+                    <img height="100PX" src="./OIP.webp" alt="img">
+                    <h4 style="margin-top: -100px;margin-left: 80px;">KIS KIS KO PYAR KARU 2
+                        <p
+                            style="border: 1px solid black;margin-left: 210px;margin-top: -18px; border-radius:3px;background-color: white;">
+                        </p>
+                    </h4>
+                    <h5 style="color: grey;margin-top: 0px;margin-left: 80px;">KAPIL SHARMA</h5>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <div style="background-color: white;height: 100px;width: 370px;">
+                    <img height="100PX" src="./baby-john-movie-review.jpg" alt="img">
+                    <h4 style="margin-top: -100px;margin-left: 80px;">Baby John
+                        <p
+                            style="border: 1px solid black;margin-left: 210px;margin-top: -18px; border-radius:3px;background-color: white;">
+                        </p>
+                    </h4>
+                    <h5 style="color: grey;margin-top: 0px;margin-left: 80px;">VARUN DHAVAN</h5>
+                </div>
+            </td>
+            <td>
+                <div style="background-color: white;height: 100px;width: 370px;">
+                    <img height="100PX" src="./new-posters-from-circus-movie-v0-3c5afab6ga2a1.webp" alt="img">
+                    <h4 style="margin-top: -100px;margin-left: 100px;">Circus
+                        <p
+                            style="border: 1px solid black;margin-left: 210px;margin-top: -18px; border-radius:3px;background-color: white;">
+                        </p>
+                    </h4>
+                    <h5 style="color: grey;margin-top: 0px;margin-left: 100px;">RANVEER SINGH</h5>
+                </div>
+            </td>
+        </tr>
+    </table><br><br>
+    <div style="background-color: black; margin :100PX; width: 1200px; height: 20px; margin-top: -40px;">
+        <h3 style="color: white; margin-left: -1000px;"><i class="fa-solid fa-arrow-right"></i>category list</h3>
+    </div>
+    <div class="category-container">
+        <div class="box">
+            <div class="box-top">🎵</div>
+            <div class="box-bottom">Music</div>
+        </div>
+        <div class="box">
+            <div class="box-top">👤</div>
+            <div class="box-bottom">Bhojpuri Songs</div>
+        </div>
+        <div class="box">
+            <div class="box-top">✂️</div>
+            <div class="box-bottom">Ringtones</div>
+        </div>
+        <div class="box">
+            <div class="box-top">🔍</div>
+            <div class="box-bottom">Search Files</div>
+        </div>
+    </div>
+
+    <div class="section-header">● Recent Albums</div>
+    <div class="items-row">
+        <div class="item">Jalebi</div>
+        <div class="item">Gift</div>
+        <div class="item">Enemy</div>
+        <div class="item">Th Hi Tu</div>
+        <div class="item">Haye Boo!</div>
+        <div class="item">90-90</div>
+        <div class="item">Tikuliya</div>
+        <div class="item">Gulabi</div>
+    </div>
+    <div class="header-bar">
+        <span style="margin-right:10px;">⚪</span> Superhit Songs Ever
+    </div>
+
+    <div class="songs-container">
+        <div class="song-box">Gaj Ka Ghunghat</div>
+        <div class="song-box">DZAIUM</div>
+        <div class="song-box">Lutt Putt Gaya</div>
+        <div class="song-box">Milangey</div>
+        <div class="song-box">Yimmy Yimmy</div>
+        <div class="song-box">Tere Bin</div>
+    </div>
+
+    <div class="category-container">
+        <div class="cat-name">Bollywood Music</div>
+        <a href="#" class="view-all">View All</a>
+
+        <div class="cat-name">Punjabi Songs</div>
+        <a href="#" class="view-all">View All</a>
+
+        <div class="cat-name">Indipop Songs</div>
+        <a href="#" class="view-all">View All</a>
+    </div>
+    <div class="button-row">
+        <div class="btn-black">Gaj Ka Ghunghat</div>
+        <div class="btn-black">DZAIUM</div>
+        <div class="btn-black">Lutt Putt Gaya</div>
+        <div class="btn-black">Milangey</div>
+        <div class="btn-black">Yimmy Yimmy</div>
+    </div>
+
+    <div class="button-row">
+        <div class="btn-black">Bollywood Music</div> <a href="#" class="btn-red">View All</a>
+        <div class="btn-black">Punjabi Songs</div> <a href="#" class="btn-red">View All</a>
+        <div class="btn-black">Indipop Songs</div> <a href="#" class="btn-red">View All</a>
+    </div>
+
+    <div class="album-grid">
+        <div class="album-card">
+            <img src="./51g8LdGbe0L.webp" alt="song">
+            <div class="album-info"><b>Dunki - MP3</b><br>Lutt Putt Gaya<br>Arijit Singh</div>
+        </div>
+        <div class="album-card">
+            <img src="./size_m_1737111804.webp" alt="song">
+            <div class="album-info"><b>Millenior- MP3</b><br>Honey SINGH</div>
+        </div>
+        <div class="album-card">
+            <img src="./size_m_1747310816.webp" alt="song">
+            <div class="album-info"><b>HOUSEFULL 5- MP3</b><br>LAL PARI<br>Honey Singh</div>
+        </div>              
+    </div>
+    <div class="album-grid"> 
+        <div class="album-card">
+            <img src="./51g8LdGbe0L.webp" alt="song">
+            <div class="album-info"><b>Dunki - MP3</b><br>Lutt Putt Gaya<br>Arijit Singh</div>
+        </div>
+        <div class="album-card">
+        <img src="./size_m_1737111804.webp" alt="song">
+            <div class="album-info"><b>Millenior- MP3</b><br>Honey SINGH</div>
+        </div>
+        <div class="album-card">
+            <img src="./size_m_1747310816.webp" alt="song">
+            <div class="album-info"><b>HOUSEFULL 5- MP3</b><br>LAL PARI<br>Honey Singh</div>
+        </div>  
+    </div>
+     <div class="album-grid"> 
+        <div class="album-card">
+            <img src="./51g8LdGbe0L.webp" alt="song">
+            <div class="album-info"><b>Dunki - MP3</b><br>Lutt Putt Gaya<br>Arijit Singh</div>
+        </div>
+        <div class="album-card">
+            <img src="./size_m_1737111804.webp" alt="song">
+            <div class="album-info"><b>Millenior- MP3</b><br>Honey SINGH</div>
+        </div>
+        <div class="album-card">
+            <img src="./size_m_1747310816.webp" alt="song">
+            <div class="album-info"><b>HOUSEFULL 5- MP3</b><br>LAL PARI<br>Honey Singh</div>
+        </div>
+    </div>

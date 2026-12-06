@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Basic Admission Form</title>
+</head>
+<body>
+    <CEnter>
+  <h1>Admission Form</h1>
+  <form>
+
+    <!-- Personal Information -->
+    <h2>Personal Information</h2>
+    <label> FULL Name:</label> 
+    <input type="text" name="fullName" required><br><br>
+    <LABLE>Date of Birth:</LABLE> 
+    <input type="date" name="dob" required><br><br>
+    <lable>Gender:</lable>
+    <input type="radio" name="gender" value="Male"> Male
+    <input type="radio" name="gender" value="Female"> Female
+    <input type="radio" name="gender" value="Other"> Other<br><br>
+    <lable>Contact Number</label>
+    <input type="tel" name="phone"><br><br>
+   <label> Email:</label> 
+   <input type="email" name="email"><br><br>
+
+        <h2>Academic Information</h2>
+    Last School/College: <input type="text" name="school"><br><br>
+    Year of Passing: <input type="text" name="year"><br><br>
+    Percentage/Grade: <input type="text" name="grade"><br><br>
+
+    <h2>Course Applied For</h2>
+    <select name="course">
+      <option value="BA">B.A</option>
+      <option value="BSc">B.Sc</option>
+      <option value="BCom">B.Com</option>
+      <option value="BCA">BCA</option>
+    </select><br>
+
+    <input type="submit" value="Submit">
+
+  </form>
+  </CENter>
+</body>
+</html>

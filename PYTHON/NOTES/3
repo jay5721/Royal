@@ -1,0 +1,258 @@
+## 📝 Notes: Nested if...else Statement
+### 🔹 Definition
+- A **nested if statement** is an `if` statement placed **inside another if statement**.  
+- It allows checking **multiple conditions sequentially** before making a final decision.  
+- The **inner if** executes only if the **outer if** condition is `True`.
+---
+### 🔹 Key Points
+- Used when decisions depend on **multiple layers of conditions**.  
+- Helps in **hierarchical decision-making**.  
+- Structure:  
+  - Outer `if` → checks the first condition.  
+  - Inner `if` → checks the next condition only if the outer one passes.  
+  - Can include `else` blocks at both levels.
+---
+### 🔹 Syntax (Python Example)
+```python
+if condition1:
+    # Outer if block
+    if condition2:
+        # Inner if block
+    else:
+        # Inner else block
+else:
+    # Outer else block
+```
+---
+### 🔹 Advantages
+- Allows **fine-grained control** over logic.  
+- Useful when conditions are **dependent on each other**.  
+### 🔹 Disadvantages
+- Can become **hard to read** if too many nested levels are used.  
+- Better alternatives: **logical operators** (`and`, `or`) or **elif** statements.
+###  syntax
+if condition1:
+    if condition2:
+        # statements when both condition1 and condition2 are true
+    else:
+        # statements when condition1 is true but condition2 is false
+else:
+    # statements when condition1 is false
+
+Here’s a clean set of **study notes** based on the uploaded material about Python’s `if...elif...else` statement:
+
+---
+
+## 🐍 Python Conditional Statements: `if...elif...else`
+
+### 🔑 Definition
+- Used to test **multiple conditions**.
+- Executes the block of code for the **first True condition**.
+- If no condition is True, the `else` block runs.
+
+---
+
+### ⚙️ How It Works
+1. `if` → checks the first condition.
+2. `elif` (short for *else if*) → checks additional conditions if the previous ones are False.
+3. `else` → executes when none of the conditions are True.
+
+---
+
+### 📌 Key Points
+- Decision-making tool in Python.
+- Conditions are tested **one by one** in order.
+- Only the **first True condition’s block** executes.
+- If no condition matches, the `else` block provides a fallback.
+---
+
+Here’s a fresh set of **concise notes** on Python’s `if...elif...else` statement, without copying the text from your material:
+
+---
+
+## 🐍 Python `if...elif...else` Notes
+
+### 🔎 Purpose
+- Handles **multiple decision paths** in a program.
+- Ensures only **one block** runs — the first condition that evaluates to True.
+
+---
+
+### 🧩 Structure
+- **`if`** → starts the chain, checks the first condition.
+- **`elif`** → adds extra checks if the previous ones fail.
+- **`else`** → acts as a fallback when no condition matches.
+
+---
+
+### 🚦 Flow
+1. Evaluate conditions **top to bottom**.
+2. Stop at the **first True condition**.
+3. Skip the rest once a block executes.
+4. If none are True → run the `else` block.
+
+---
+# 📘 Looping Statements in Python
+
+### 🔹 Definition
+- A **loop** is a control structure that repeatedly executes a block of code while a condition is `True` or until all items in a sequence have been processed.  
+- Purpose: Instead of writing the same code many times, loops automate repetitive tasks.
+---
+### 🔹 Types of Loops in Python
+
+| Loop Type   | Purpose |
+|-------------|------------------------------------------------|
+| **while loop** | Executes repeatedly **while a condition is True**. |
+| **for loop**   | Executes once for **each item in a sequence or range**. |
+
+---
+📘 Java Bean – StudentBean
+
+🔹 Purpose
+
+A Java Bean is a reusable software component that encapsulates data.
+
+It follows encapsulation: keeping fields private and accessing them through public methods.
+
+🔹 Fields (implied in code)
+
+rno → Roll number (int)
+
+name → Student name (String)
+
+std → Standard/class (int)
+
+marks → Marks obtained (int)
+
+🔹 Getter Methods
+
+Used to retrieve values of private fields.
+
+Naming convention: getX()
+
+🔹 Setter Methods
+
+Used to update/modify values of private fields.
+
+Naming convention: setX()
+
+🔹 Key Points
+
+Encapsulation ensures data security and controlled access.
+
+Consistency: Getters and setters follow a standard naming pattern.
+
+Framework use: Beans are widely used in JSP, Hibernate, and other frameworks for data transfer.
+
+Here are concise study notes from the uploaded material, without examples:
+
+---
+
+# 📘 Python – While Loop Concepts
+
+### 🔹 While Condition
+- The loop **checks the condition before each iteration**.  
+- If the condition is **True**, the loop body executes.  
+- If the condition is **False**, the loop terminates.  
+
+---
+
+### 🔹 Update
+- The **update** changes the value of the loop variable.  
+- Without an update, the loop may run forever (**infinite loop**).  
+
+---
+
+### 🔹 Key Points
+- Always ensure the loop condition will eventually become False.  
+- Updates prevent infinite repetition.  
+- While loops are useful when the number of iterations is **not fixed** and depends on a condition.  
+---
+
+Here are clear and concise **notes on the Python `for` loop** from your material:
+
+---
+
+# 📘 Python – For Loop
+
+### 🔹 Definition
+- A **for loop** is a control statement that repeatedly executes a block of code by iterating over a **sequence** or a **range of values**.  
+- It is a looping (iteration) statement in Python.  
+
+---
+
+### 🔹 Characteristics
+- Executes a block of code a **fixed number of times** or until all items in a sequence are processed.  
+- Works with sequences such as **string, list, tuple, range, dictionary**.  
+- Unlike the **while loop**, the **for loop automatically updates the loop variable**.  
+
+---
+
+### 🔹 Syntax
+- **Using `range()`**  
+  `for variable in range(start, stop, step):`  
+
+- **Using a sequence**  
+  `for variable in sequence:`  
+
+---
+
+### 🔹 Key Points
+- Best suited when the number of iterations is **known or finite**.  
+- Simplifies iteration by handling updates automatically.  
+- Commonly used in data processing, iteration over collections, and repetitive tasks.  
+---
+
+Here are clear and concise **notes on Python Functions** for your study:
+
+---
+
+# 📘 Python – Functions
+
+### 🔹 Definition
+- A **function** is a block of reusable code that performs a specific task.  
+- It helps in organizing code, avoiding repetition, and improving readability.  
+
+---
+
+### 🔹 Characteristics
+- Functions are defined once and can be called multiple times.  
+- They can take **inputs (parameters)** and return **outputs (values)**.  
+- Promote **modularity** and **code reusability**.  
+
+---
+
+### 🔹 Syntax
+def function_name(parameters):
+    # function body
+    return value
+```
+
+---
+
+### 🔹 Types of Functions
+- **Built-in functions** → Already available in Python (e.g., `len()`, `print()`, `sum()`).  
+- **User-defined functions** → Created by the programmer using `def`.  
+
+---
+
+### 🔹 Key Points
+- Use functions to break large programs into smaller, manageable parts.  
+- Parameters allow passing data into functions.  
+- The `return` statement sends data back to the caller.  
+- Functions improve **readability, maintainability, and testing** of code.  
+---
+Here are concise **notes on Key Features of Functions in Python**:
+
+---
+
+# 📘 Key Features of Functions
+
+1. Functions are **reusable blocks of code**.  
+2. **Defined using the `def` keyword**.  
+3. Can accept **arguments (inputs)**.  
+4. Can return **values (outputs)** using the `return` statement.  
+5. Improve **code readability** and reduce duplication.  
+6. Make programs **modular** and easier to debug.  
+
+---
