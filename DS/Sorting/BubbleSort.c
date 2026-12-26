@@ -1,8 +1,8 @@
-#include<stdio.h>
+#include <stdio.h>
 #define SIZE 5
 
+//int arr[] = {50, -40, 130, 17, 10};
 int arr[] = {50, 40, 30, 20, 10};
-
 void display()
 {
     int i;
@@ -15,28 +15,32 @@ void display()
     }
 }
 
-void bubbleSort()
+void selectionSort()
 {
-    int i, j, tmp;
+    int j, tmp, i, min;
 
     for(i = 0; i < SIZE - 1; i++)
     {
-        for(j = 0; j < SIZE - i - 1; j++)
+        min = i;
+
+        for(j = i + 1; j < SIZE; j++)
         {
-            if(arr[j] > arr[j + 1])
+            if(arr[j] < arr[min])
             {
-                tmp = arr[j];
-                arr[j] = arr[j + 1];
-                arr[j + 1] = tmp;
+                min = j;
             }
         }
+
+        tmp = arr[i];
+        arr[i] = arr[min];
+        arr[min] = tmp;
     }
 }
 
 int main()
 {
     display();
-    bubbleSort();
+    selectionSort();
     display();
 
     return 0;

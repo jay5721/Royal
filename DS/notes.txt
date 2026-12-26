@@ -288,4 +288,22 @@ LiFO  --> whatsapp , call , gallery , a + b - c * d ,
 FiFo --> First in first out 
 FCFS -> first come firs serve 
 
-FiFo --> billing counter , server request , printer print , cpu task , keyboard , 
+FiFo --> billing counter , server request , printer print , cpu task , keyboard 
+
+Sorting 
+
+    1) bubble sort 
+    2) selection sort 
+    3) insertion sort 
+    4) merge sort 
+    5) quick sort 
+
+
+data => 10 30 20 
+sort by asc  low to high  => 10 20 30 
+sort by desc hight to low => 30 20 10 
+
+
+Bubble Sort --> 
+
+    50  20  10  40  30  60  17
