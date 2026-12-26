@@ -5,7 +5,7 @@ public class classob {
         // int a[] = new int[5];
         // System.out.println("int Array Object : " + a);
 
-        Student s[] = new Student[3];
+        Student s[] = new Student[3];            
         System.out.println("Student Array Object : " + s);
 
         try (Scanner sc = new Scanner(System.in)) {
@@ -28,9 +28,15 @@ public class classob {
                 s[i].marks = sc.nextInt();
             }
 
+<<<<<<< HEAD
             for (int i = 0; i < 3; i++) {
                 System.out.println(s[i].rno + " " + s[i].name + " " + s[i].std + " " + s[i].marks);
             }
+=======
+        for (int i = 0; i < 3; i++) {
+            System.out.println(s[i].rno + " " + s[i].name + " " + s[i].std + " " + s[i].marks);
+               }
+>>>>>>> 2952401a1e395721b79e9b260823290499c2a737
         }
     }
 }
@@ -40,4 +46,8 @@ class Student {
     String name;
     int std;
     int marks;
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> 2952401a1e395721b79e9b260823290499c2a737

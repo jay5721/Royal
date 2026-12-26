@@ -245,3 +245,47 @@ display --- display
 PUSH 
 
 display 
+
+
+stack -> C -> string reverse 
+
+enter string 
+royal 
+layor 
+
+enter string 
+Hmt
+tmH
+
+
+int stack --> char stack 
+push('r')
+push('o')
+push('y')
+push('a')
+push('l')
+display(); // layor 
+
+
+---------------------------------------------------
+( )  -> 
+
+()
+
+( ( [ ] )  [ ] { } ) ( ) -> valid 
+
+parenthesis validaor 
+
+input -> () []  ()([])  
+valid
+invalid 
+STACK 
+-----------------------------------------------------
+
+LiFO  --> whatsapp , call , gallery , a + b - c * d , 
+
+
+FiFo --> First in first out 
+FCFS -> first come firs serve 
+
+FiFo --> billing counter , server request , printer print , cpu task , keyboard , 
