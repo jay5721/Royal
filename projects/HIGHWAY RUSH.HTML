@@ -1,0 +1,77 @@
+  
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Highway Rush</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <main class="game">
+
+        <h1>HIGHWAY <span>RUSH</span></h1>
+
+        <div class="stats">
+
+            <div>
+                <small>SCORE</small>
+                <b id="score">0</b>
+            </div>
+
+            <div>
+                <small>SPEED</small>
+                <b id="speed">0</b>
+            </div>
+
+            <div>
+                <small>BEST</small>
+                <b id="best">0</b>
+            </div>
+
+        </div>
+
+        <div id="road" class="road">
+
+            <div class="lane lane-one"></div>
+            <div class="lane lane-two"></div>
+
+            <div id="player" class="car player">
+                <div class="window"></div>
+            </div>
+
+            <div id="menu" class="menu">
+
+                <h2 id="title">Ready to Race?</h2>
+
+                <p id="message">
+                    Avoid other cars and increase your score.
+                </p>
+
+                <button id="start">START GAME</button>
+
+            </div>
+
+        </div>
+
+        <div class="controls">
+
+            <button id="left">← LEFT</button>
+
+            <button id="right">RIGHT →</button>
+
+        </div>
+
+        <p class="hint">
+            Use arrow keys to control your car.
+        </p>
+
+    </main>
+
+</body>
+</html>

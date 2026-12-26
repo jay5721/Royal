@@ -1,0 +1,256 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 14px;
+    font-family: Arial, sans-serif;
+    color: white;
+    background: radial-gradient(
+        ellipse at top,
+        #1b3654,
+        #090e1a
+    );
+}
+
+.game {
+    width: min(440px, 100%);
+}
+
+h1 {
+    margin: 0 0 12px;
+    text-align: center;
+    font-weight: 900;
+    font-style: italic;
+}
+
+h1 span {
+    color: #ffbf36;
+}
+
+/* Score, speed and best score */
+
+.stats {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.stats div {
+    flex: 1;
+    padding: 10px;
+    background: #19283e;
+    border: 1px solid #344a65;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.stats small {
+    font-size: 10px;
+    color: #a7bdd9;
+}
+
+.stats b {
+    display: block;
+    font-size: 21px;
+    margin-top: 4px;
+}
+
+/* Racing Road */
+
+.road {
+    height: min(520px, 63vh);
+    min-height: 280px;
+    position: relative;
+    overflow: hidden;
+    background: #303642;
+    border-left: 9px solid white;
+    border-right: 9px solid white;
+    border-radius: 9px;
+    box-shadow: 0 18px 45px #0008;
+}
+
+/* Animated Road Lines */
+
+.lane {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 5px;
+
+    background: repeating-linear-gradient(
+        to bottom,
+        white 0 42px,
+        transparent 42px 88px
+    );
+
+    background-position: 0 0;
+}
+
+.lane-one {
+    left: 33.33%;
+}
+
+.lane-two {
+    left: 66.67%;
+}
+
+.road.running .lane {
+    animation: drive 0.45s linear infinite;
+}
+
+@keyframes drive {
+    to {
+        background-position: 0 88px;
+    }
+}
+
+/* Car Design */
+
+.car {
+    position: absolute;
+    width: 15%;
+    max-width: 62px;
+    height: 79px;
+
+    transform: translateX(-50%);
+
+    border-radius: 15px 15px 9px 9px;
+
+    background: linear-gradient(
+        90deg,
+        #a8c3de,
+        #f4f6fa,
+        #a8c3de
+    );
+
+    border: 2px solid #131722;
+    box-shadow: 0 6px 12px #0009;
+    z-index: 2;
+}
+
+/* Car Wheels */
+
+.car::before,
+.car::after {
+    content: "";
+    position: absolute;
+    width: 7px;
+    height: 17px;
+    background: #0e1219;
+    border-radius: 3px;
+    top: 14px;
+    box-shadow: 0 38px #0e1219;
+}
+
+.car::before {
+    left: -6px;
+}
+
+.car::after {
+    right: -6px;
+}
+
+/* Car Windows */
+
+.window {
+    position: absolute;
+    top: 19px;
+    left: 13%;
+    width: 74%;
+    height: 20px;
+    background: #16354e;
+    border-radius: 5px 5px 2px 2px;
+    box-shadow: 0 25px 0 -3px #16354e;
+}
+
+/* Player Car */
+
+.player {
+    left: 50%;
+    bottom: 25px;
+
+    background: linear-gradient(
+        90deg,
+        #ee7300,
+        #ffbf36,
+        #ee7300
+    );
+
+    z-index: 3;
+}
+
+/* Opponent Cars */
+
+.traffic {
+    top: -90px;
+}
+
+/* Start and Game Over Menu */
+
+.menu {
+    position: absolute;
+    z-index: 5;
+    inset: 0;
+    display: grid;
+    place-content: center;
+    padding: 20px;
+    text-align: center;
+    background: #070e1ccc;
+}
+
+.menu.hidden {
+    display: none;
+}
+
+.menu h2 {
+    margin: 0;
+    font-size: 28px;
+}
+
+.menu p {
+    color: #b8c9df;
+    line-height: 1.5;
+}
+
+/* Button Design */
+
+button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 8px;
+    background: #ffbf36;
+    color: #151515;
+    font-weight: bold;
+    cursor: pointer;
+    touch-action: manipulation;
+}
+
+button:active {
+    transform: scale(0.96);
+}
+
+button:hover {
+    background: orange;
+}
+
+.controls {
+    display: flex;
+    gap: 10px;
+    margin-top: 14px;
+}
+
+.controls button {
+    flex: 1;
+}
+
+.hint {
+    text-align: center;
+    color: #a7bdd9;
+    font-size: 12px;
+}
