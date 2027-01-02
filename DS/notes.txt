@@ -307,3 +307,52 @@ sort by desc hight to low => 30 20 10
 Bubble Sort --> 
 
     50  20  10  40  30  60  17
+Selection sort ---> 
+
+    50  20  10  40  30  60  17
+
+Linked List :- Dynamic list 
+
+//SMA 
+//static -- fix 
+int arr[10]; //4 byte * 10 = 40 byte 
+//10 20 30 40 50  --> 20 byte 
+//10 20 30 40 50 60 70 80 90 100 X X X X  --> Full 
+
+
+
+DMA --> allocate , de-allocate ,re-allocate 
+
+
+allocate --- calloc()  malloc()
+release  --- free()
+        ---- realloc()
+
+malloc -> single block
+calloc -> multiple block 
+
+#include<stdlib.h> 
+calloc() malloc() free() 
+pointer 
+
+store the address ->
+
+int *p;   address int 
+char *c; 
+float *f; 
+
+
+int x = 20 ;
+int *p; 
+
+how can we access address? 
+& 
+p = &x; 
+
+
+printf(" %d " ,x); 
+print(" %d ",p);
+
+
+
+int Variable using dma 
