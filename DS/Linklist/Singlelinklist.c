@@ -1,31 +1,56 @@
-#include<stdio.h>
-#include<stdlib.h>
+#include <stdio.h>
+#include <stdlib.h>
 
-struct node{
+// self ref. structure
+
+struct node
+{
     int data;
     struct node *next;
-};
+} *head = NULL, *last = NULL;
 
-struct node *head = NULL, *last = NULL;
+void addNode(int num)
+{
+    struct node *tmp;
+    if (head == NULL)
+    {
+        tmp = (struct node *)malloc(sizeof(struct node));
+        tmp->data = num;
+        tmp->next = NULL;
+        head = tmp;
+        last = tmp;
+    }
+    else
+    {
 
-int main(){
-        struct node *temp=(struct node*)malloc(sizeof(struct node));
-        temp->data=10;
-        temp->next=NULL;
-        head=temp;
-        last=temp;
+        tmp = (struct node *)malloc(sizeof(struct node));
+        tmp->data = num;
+        tmp->next = NULL;
+        last->next = tmp;
+        last = tmp;
+    }
+}
 
-        temp=(struct node*)malloc(sizeof(struct node));
-        temp->data=20;
-        temp->next=NULL;
-        last->next=temp;
-        last=temp;
-    
-        temp=(struct node*)malloc(sizeof(struct node));
-        temp->data=30;
-        temp->next=NULL;
-        last->next=temp;
-        last=temp;    
+void display()
+{
+    struct node *p = head;
+    while (p != NULL)
+    {
+        printf(" %d ", p->data);
+        p = p->next;
+    }
+}
 
-        return 0;
+int main()
+{
+
+    addNode(10);
+    addNode(20);
+    addNode(30);
+    addNode(40);
+    addNode(50);
+
+    display();
+
+    return 0;
 }
