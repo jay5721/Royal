@@ -356,3 +356,14 @@ print(" %d ",p);
 
 
 int Variable using dma 
+
+linke list ---> dynamic list --> 
+
+
+    5000| jay,101,full
+    
+    4000| megh,102,full
+    
+    9000| ram,103,full
+    
+    7000| sonam,104,full
